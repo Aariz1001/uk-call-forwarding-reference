@@ -1,0 +1,123 @@
+[
+  {
+    "id": "bt-business",
+    "name": "BT Business (Landline, Digital Voice, Cloud Voice Express)",
+    "category": "Business Landline & Cloud Voice",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "PSTN/Featureline star codes (*21*, *61*, *67*), BT Business Cloud Voice Express portal, or My BT / Digital Voice portal",
+    "voicemailTrapNote": "BT Answer 1571 or Cloud Voice voicemail often answers around 15-20s by default; set no-answer divert shorter than voicemail or disable 1571 on the line.",
+    "officialDocsUrl": "https://business.bt.com/help/article/using-call-diversion-to-forward-calls/"
+  },
+  {
+    "id": "microsoft-teams-phone",
+    "name": "Microsoft Teams Phone",
+    "category": "Cloud PBX / UCaaS",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "Teams Admin Center Auto Attendant after-hours routing and Call Queue timeout, overflow, or no-agent rules to an external PSTN number",
+    "voicemailTrapNote": "Personal voicemail or queue timeout rules can intercept calls early; confirm outbound PSTN permissions and Voice Routing Policy, and route urgent transfers to a separate staff number to avoid queue loops.",
+    "officialDocsUrl": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-design-call-flows"
+  },
+  {
+    "id": "ee-business",
+    "name": "EE Business",
+    "category": "UK Mobile Network",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": false,
+    "divertMechanism": "GSM shortcodes (**61*<number>*11*<seconds>#, **67*, **62*, **21*) or handset Call Forwarding settings; scheduled after-hours routing requires a cloud PBX",
+    "voicemailTrapNote": "EE Voicemail (222) commonly triggers at 15-20s; configure **61* with 10s or 15s (5-second increments up to 30s) or turn off carrier voicemail so the divert wins.",
+    "officialDocsUrl": "https://business.ee.co.uk/help/ee-getting-started/manage-call-diverts/"
+  },
+  {
+    "id": "vodafone-uk",
+    "name": "Vodafone UK",
+    "category": "UK Mobile Network",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": false,
+    "divertMechanism": "GSM shortcodes in +44 E.164 format (**61*, **67*, **62*, **21*) or handset settings on Pay Monthly plans; temporarily turn off Wi-Fi Calling if shortcodes fail",
+    "voicemailTrapNote": "Vodafone Voicemail (121) defaults near 15-20s; set **61* ring delay below the voicemail threshold or disable network voicemail on the SIM.",
+    "officialDocsUrl": "https://www.vodafone.co.uk/help/mobile/how-do-i-manage-call-diverts"
+  },
+  {
+    "id": "o2-business",
+    "name": "O2 Business",
+    "category": "UK Mobile & Business Voice",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": false,
+    "divertMechanism": "GSM shortcodes (**61*<number>*11*<seconds>#, **67*, **62*, **21*) on mobile handsets, My O2 Business portal, or admin-controlled fixed-line diverts",
+    "voicemailTrapNote": "O2 Voicemail (901) defaults to 15-20s; keep no-answer ring duration shorter than 901 voicemail or deactivate voicemail before relying on **61*.",
+    "officialDocsUrl": "https://o2business.co.uk/help-centre/voice/analogue-lines-calls/analogue-call-diverts/"
+  },
+  {
+    "id": "three-uk",
+    "name": "Three UK",
+    "category": "UK Mobile Network",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": false,
+    "divertMechanism": "Handset Call Forwarding settings (iOS Settings > Phone > Call Forwarding; Android Supplementary Services) or GSM shortcodes (**61*, **67*, **62*, **21*) in +44 format",
+    "voicemailTrapNote": "Three Voicemail (123) often answers around 15-20s; verify ring timing from a second phone and shorten **61* or request a voicemail delay change via Three support.",
+    "officialDocsUrl": "https://www.three.co.uk/support"
+  },
+  {
+    "id": "gamma-horizon",
+    "name": "Gamma Horizon",
+    "category": "Hosted Cloud PBX",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "Horizon User or Admin Web Portal (Call Setup > Call Handling / Call Forwarding) or feature codes (*72/*73 Always, *90/*91 Busy, *92/*93 No Answer); *21* only checks status",
+    "voicemailTrapNote": "User voicemail or Hunt Group overflow settings can supersede no-answer diverts; set the divert ring count lower than voicemail and verify Call Group schedules.",
+    "officialDocsUrl": "https://gammagroup.co/support/user-support-and-training/horizon/"
+  },
+  {
+    "id": "3cx",
+    "name": "3CX",
+    "category": "IP PBX / Cloud PBX",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "3CX Web Client (Settings > Call Forwarding) status profiles (Available, Away, Out of Office) and Management Console Inbound Rules / Office Hours schedules",
+    "voicemailTrapNote": "Extension ring timeout defaults (often 20s) route to 3CX voicemail unless 'Forward to External Number' is explicitly selected for No Answer, Busy, and Out of Office.",
+    "officialDocsUrl": "https://www.3cx.com/user-manual/call-forwarding/"
+  },
+  {
+    "id": "ringcentral-uk",
+    "name": "RingCentral UK",
+    "category": "Cloud PBX / UCaaS",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "RingCentral app (Call rules > Forward all calls) or Admin Portal (Phone System > Users / Auto-Receptionist > Call Handling & Forwarding for Work Hours and After Hours)",
+    "voicemailTrapNote": "Enabling 'Forward all calls' overrides Work Hours and After Hours schedules; for conditional overflow, keep it off and set Work Hours ring duration shorter than voicemail fallback.",
+    "officialDocsUrl": "https://support.ringcentral.com/article-v2/Forwarding-calls-external-number.html?brand=RC_UK&product=RingEX&language=en_GB"
+  },
+  {
+    "id": "voipfone",
+    "name": "Voipfone",
+    "category": "UK VoIP Provider",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "Voipfone Control Panel (Services > Call Diverts) supporting Always, Busy, No Answer, When Closed, and PSTN Failover; requires active calling credit for outbound legs",
+    "voicemailTrapNote": "An active 'Always' divert overrides Busy and No Answer rules; if diverts are cleared or account credit runs out, unanswered calls fall back to Voipfone Voicemail.",
+    "officialDocsUrl": "https://www.voipfone.co.uk/support/control-panel/services/call-diverts"
+  },
+  {
+    "id": "yay-com",
+    "name": "Yay.com",
+    "category": "UK VoIP Provider",
+    "supportsNoAnswer": true,
+    "supportsBusy": true,
+    "supportsAfterHours": true,
+    "divertMechanism": "Yay.com Dashboard Call Routes (Voice > Inbound Settings > Routing) with Time Diary for after-hours, or SIP User Call Handling routes (Busy, No Answer, Unreachable)",
+    "voicemailTrapNote": "SIP User Unconditional forwarding overrides conditional Call Handling routes; place any Voicemail module downstream of the external Forward Call module in visual Call Routes.",
+    "officialDocsUrl": "https://www.yay.com/faq/call-routing/call-forwarding/"
+  }
+]
