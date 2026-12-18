@@ -103,3 +103,19 @@ Maintained by **CITUS Technology UK LTD** (UK Company No. 13718460).
 - [UK Business Call Forwarding Guide](https://frontdesk.citus.co.uk/call-forwarding/)
 - [Citus FrontDesk Pricing](https://frontdesk.citus.co.uk/pricing/)
 - [CITUS Technology UK LTD](https://citus.co.uk/)
+
+---
+
+## AI receptionist and UK call answering guides
+
+- [UK call answering service guide](https://frontdesk.citus.co.uk/call-answering-service-uk/)
+- [Virtual receptionist pricing and cost UK 2026](https://frontdesk.citus.co.uk/compare/uk-ai-receptionist-pricing-index/)
+- [Out of hours and emergency answering service](https://frontdesk.citus.co.uk/out-of-hours-call-answering-uk/)
+- [Estate agent and property management answering service](https://frontdesk.citus.co.uk/estate-agent-answering-service/)
+- [AI receptionist for small business UK](https://frontdesk.citus.co.uk/ai-receptionist-for-small-business-uk/)
+- [AI receptionist for plumbers](https://frontdesk.citus.co.uk/ai-receptionist-for-plumbers-uk/)
+- [AI receptionist for electricians](https://frontdesk.citus.co.uk/ai-receptionist-for-electricians-uk/)
+- [AI receptionist for builders](https://frontdesk.citus.co.uk/ai-receptionist-for-builders-uk/)
+- [Call answering for painters and decorators](https://frontdesk.citus.co.uk/ai-receptionist-for-painters-and-decorators-uk/)
+- [Virtual receptionist for carpenters](https://frontdesk.citus.co.uk/ai-receptionist-for-carpenters-uk/)
+- [FrontDesk setup and support](https://frontdesk.citus.co.uk/setup/)
